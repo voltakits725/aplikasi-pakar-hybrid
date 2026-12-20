@@ -1,0 +1,8 @@
+fastapi[standard]>=0.115.0
+SQLAlchemy>=2.0.35
+PyMySQL>=1.1.1
+cryptography>=43.0.0
+pydantic-settings>=2.6.0
+PyJWT>=2.9.0
+bcrypt>=4.2.0
+pytest>=8.3.0
